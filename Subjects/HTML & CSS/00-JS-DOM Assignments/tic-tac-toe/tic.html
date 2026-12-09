@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#15112c">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="tic.js" defer></script>
+</head>
+<body>
+    <main class="game-shell">
+        <section class="game-card" aria-labelledby="game-title">
+            <p class="eyebrow">CLASSIC 3 × 3</p>
+            <h1 id="game-title">Tic Tac <span>Glow</span></h1>
+            <p class="subtitle">Pick your starting player, then own the board.</p>
+            <div class="scoreboard" aria-label="Player symbols">
+                <div class="player player-x">
+                    <span>X</span>
+                    <small>Player One</small>
+                </div>
+                <div class="versus">VS</div>
+                <div class="player player-o">
+                    <span>O</span>
+                    <small>Player Two</small>
+                </div>
+            </div>
+            <p id="result" class="status" role="status" aria-live="polite">X goes first</p>
+            <div id="grid" aria-label="Tic tac toe board">
+                <button class="btn" aria-label="Cell 1"></button>
+                <button class="btn" aria-label="Cell 2"></button>
+                <button class="btn" aria-label="Cell 3"></button>
+                <button class="btn" aria-label="Cell 4"></button>
+                <button class="btn" aria-label="Cell 5"></button>
+                <button class="btn" aria-label="Cell 6"></button>
+                <button class="btn" aria-label="Cell 7"></button>
+                <button class="btn" aria-label="Cell 8"></button>
+                <button class="btn" aria-label="Cell 9"></button>
+            </div>
+            <div class="controls">
+                <button id="reb" class="reset-button">↻ New game</button>
+                <div class="starter-buttons" aria-label="Choose the starting player">
+                    <button id="startx" class="start-button x-button">X starts</button>
+                    <button id="starto" class="start-button o-button">O starts</button>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
