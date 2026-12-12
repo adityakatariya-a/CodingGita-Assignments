@@ -534,24 +534,64 @@
 
 // 1. Use a `for...in` loop to print all keys of an object.
 // =>
-
+// let person = {
+//     name: "Aditya",
+//     age: 17,
+//     city: "Ahmedabad"
+// }
+// for (let key in person){
+//     console.log(key)
+// }
 
 // 2. Use a `for...in` loop to print all values of an object.
 // =>
-
+// let person = {
+//     name: "Aditya",
+//     age: 17,
+//     city: "Ahmedabad"
+// }
+// for (let values in person){
+//     console.log(person[values])
+// }
 
 // 3. Write a `for...in` loop that prints both key and value in the format `key: value`.
 // =>
-
+// let person = {
+//     name: "Aditya",
+//     age: 17,
+//     city: "Ahmedabad"
+// }
+// for (let key in person){
+//     console.log(key+" : "+person[key])
+// }
 
 // 4. Count the total number of properties in an object using a `for...in` loop.
 // =>
-
+// let person = {
+//     name: "Aditya",
+//     age: 17,
+//     city: "Ahmedabad",
+//     phoneNo : 123456789
+// }
+// let count = 0;
+// for (let key in person){
+//     count++;
+// }
+// console.log("Total properties:", count);
 
 // 5. Write a loop that prints only those properties whose values are numbers.
 // =>
-
-
+// let person = {
+//     name: "Aditya",
+//     age: 17,
+//     city: "Ahmedabad",
+//     phoneNo : 123456789
+// }
+// for (let key in person){
+//     if (typeof person[key] === "number"){
+//         console.log(key+" : "+person[key])
+//     }
+// }
 
 
 
@@ -561,24 +601,69 @@
 
 // 1. Create a student object that contains an `address` object with `city` and `pincode`.
 // =>
-
+// const student = {
+//     name: "Robert",
+//     address: {
+//         city: "Mumbai",
+//         pincode: 400001
+//     }
+// };
 
 // 2. Access and print the city from a nested address object.
 // =>
-
+// const student = {
+//     name: "Robert",
+//     address: {
+//         city: "Mumbai",
+//         pincode: 400001
+//     }
+// };
+// console.log(student.address.city);
 
 // 3. Create a company object with a nested address and an array of employees.
 // =>
-
+// const company = {
+//     name: "Coding Gita",
+//     address: {
+//         city: "gandinagar",
+//         pincode: 400001
+//     },
+//     employees: ["Aditya", "Ritik", "Om", "Utsav"]
+// };
 
 // 4. Use a `for...in` loop to print all properties of a nested object.
 // =>
-
+// const company = {
+//     name: "Coding Gita",
+//     address: {
+//         city: "gandinagar",
+//         pincode: 400001
+//     },
+// };
+// for (let key in company){
+//     if (typeof company[key] === "object"){
+//         for (let nestedKey in company[key]){
+//             console.log(nestedKey + " : " + company[key][nestedKey])
+//         }
+//     }
+// }
 
 // 5. Create a deeply nested object (object inside object inside object) and access the innermost value.
 // =>
-
-
+// let school = {
+//     name: "Greenwood High",
+//     address: {
+//         city: "Bangalore",
+//         pincode: 560001,
+//         location: {
+//             latitude: 12.9716,
+//             longitude: 77.5946
+//         }
+//     }
+// }
+// for (let key in school.address.location){
+//     console.log(key + " : " + school.address.location[key])
+// }
 
 
 
@@ -588,23 +673,65 @@
 
 // 1. Create an array of three student objects and print the name of the first student.
 // =>
-
+// const students = [
+//     { name: "Neha", marks: 85 },
+//     { name: "Raj", marks: 90 },
+//     { name: "Amit", marks: 92 }
+// ];
+// console.log(students[0].name);
 
 // 2. Loop through an array of student objects and print name and marks of each.
 // =>
-
+// const students = [
+//     { name: "Neha", marks: 85 },
+//     { name: "Raj", marks: 90 },
+//     { name: "Amit", marks: 92 }
+// ];
+// for (let i=0; i < students.length; i++){
+//     console.log(students[i].name + " : " + students[i].marks)
+// }
 
 // 3. Create an array of product objects and print the names of all products.
 // =>
-
+// const products = [
+//     {name: "Laptop", price: 80000},
+//     {name: "Smartphone", price: 50000},
+//     {name: "Tablet", price: 30000}
+// ]
+// for (let i=0; i< products.length; i++){
+//     console.log(products[i].name)
+// }
 
 // 4. From an array of student objects, find and print the student with the highest marks.
 // =>
-
+// const students = [
+//     { name: "Neha", marks: 85 },
+//     { name: "Raj", marks: 90 },
+//     { name: "Amit", marks: 92 }
+// ];
+// let highestStudent = students[0];
+// for (let i = 1; i < students.length; i++) {
+//     if (students[i].marks > highestStudent.marks) {
+//         highestStudent = students[i];
+//     }
+// }
+// console.log(highestStudent.name);
 
 // 5. Create an array of five student objects and calculate the average marks of all students.
 // =>
-
+// let students = [
+//     { name: "Neha", marks: 85 },
+//     { name: "Raj", marks: 90 },
+//     { name: "Amit", marks: 92 },
+//     { name: "Sneha", marks: 88 },
+//     { name: "Ritik", marks: 95 }
+// ];
+// let totalMarks = 0;
+// for (let i = 0; i < students.length; i++) {
+//     totalMarks += students[i].marks;
+// }
+// let averageMarks = totalMarks / students.length;
+// console.log(averageMarks);
 
 
 
@@ -614,23 +741,33 @@
 
 // 1. Write one example where an object is the correct choice.
 // =>
-
+// Use an object when you want to describe one entity.
 
 // 2. Write one example where an array is the correct choice.
 // =>
-
+// Use an array when you want to store multiple entities or values.
 
 // 3. Create one object representing a single book and one array containing three books.
 // =>
-
+// let book = {
+//     name : "Atomic Habits",
+//     author : "James Clear",
+//     pages : 505
+// };
+// let books = ["Atomic Habits", "Psycology of Money", "48 Laws Of Power"];
 
 // 4. Explain the main difference between an object and an array in one or two lines with examples.
 // =>
-
+// Object: Stores data in key-value pairs, where each value is accessed using its key. Example: let student = {name: "Aditya", age: 20};
+// Array: Stores multiple values in an ordered list, accessed using index numbers (starting from 0). Example: let fruits = ["Apple", "Mango", "Banana"];
 
 // 5. Given a real-world situation (list of employees vs details of one employee), decide whether to use an object or an array and justify.
 // =>
-
+// let employees = ["Aditya", "Rahul", "Amit"];
+// let employee = {name: "Aditya", 
+//     age: 20, 
+//     department: "IT"
+// };
 
 
 
@@ -640,23 +777,56 @@
 
 // 1. Check whether a property named `"age"` exists in an object using the `in` operator.
 // =>
-
+// const student = {
+//     name: "Ananya",
+//     age: 18,
+//     course: "CSE"
+// };
+// console.log("age" in student)
 
 // 2. Use `Object.keys()` to print all keys of an object.
 // =>
-
+// const student = {
+//     name: "Ananya",
+//     age: 18,
+//     course: "CSE"
+// };
+// console.log(Object.keys(student))
 
 // 3. Use `Object.values()` and `Object.entries()` on the same object and print both results.
 // =>
-
+// const student = {
+//     name: "Ananya",
+//     age: 18,
+//     course: "CSE"
+// };
+// console.log(Object.values(student));
+// console.log(Object.entries(student));
 
 // 4. Write code that prints the value of a property only if it exists, otherwise prints “Not found”.
 // =>
-
+// let student = {
+//     name: "Aditya",
+//     age: 20
+// };
+// if ("name" in student) {
+//     console.log(student.name);
+// } else {
+//     console.log("Not found");
+// }
 
 // 5. Create an object and write a program that prints the number of properties it has using `Object.keys()`.
 // =>
+// let student = {
+//     name: "Aditya",
+//     age: 20,
+//     course: "B.Tech",
+//     college: "Swarrnim"
+// };
 
+// let count = Object.keys(student).length;
+
+// console.log("Number of properties:", count);
 
 
 
@@ -666,23 +836,84 @@
 
 // 1. Create a student object with a `scores` array and a method that returns the total of all scores.
 // =>
+// let student = {
+//     name: "Aditya",
+//     scores: [80, 90, 75, 85],
 
+//     getTotal: function() {
+//         return this.scores.reduce((sum, score) => sum + score, 0);
+//     }
+// };
+
+// console.log(student.getTotal());
 
 // 2. Modify the `getAverage` method so that it works for any number of scores.
 // =>
+// let student = {
+//     scores: [80, 90, 75, 85],
 
+//     getAverage: function() {
+//         let total = this.scores.reduce((sum, score) => sum + score, 0);
+//         return total / this.scores.length;
+//     }
+// };
+
+// console.log(student.getAverage());
 
 // 3. Create an object with a method that returns both total and average of marks.
 // =>
+// let student = {
+//     marks: [80, 90, 70, 60],
 
+//     getResult: function() {
+//         let total = this.marks.reduce((sum, mark) => sum + mark, 0);
+//         let average = total / this.marks.length;
+
+//         return { total: total, average: average };
+//     }
+// };
+
+// console.log(student.getResult());
 
 // 4. Write a method that returns the highest score from the scores array using `this`.
 // =>
+// let student = {
+//     scores: [80, 95, 70, 85],
 
+//     getHighest: function() {
+//         return Math.max(...this.scores);
+//     }
+// };
+
+// console.log(student.getHighest());
 
 // 5. Create a student object with name, scores array, and two methods: one for average and one for grade (A/B/C based on average).
 // =>
+// let student = {
+//     name: "Aditya",
+//     scores: [90, 85, 95],
 
+//     getAverage: function() {
+//         let total = this.scores.reduce((sum, score) => sum + score, 0);
+//         return total / this.scores.length;
+//     },
+
+//     getGrade: function() {
+//         let average = this.getAverage();
+
+//         if (average >= 80) {
+//             return "A";
+//         } else if (average >= 60) {
+//             return "B";
+//         } else {
+//             return "C";
+//         }
+//     }
+// };
+
+// console.log("Name:", student.name);
+// console.log("Average:", student.getAverage());
+// console.log("Grade:", student.getGrade());
 
 
 
@@ -692,21 +923,80 @@
 
 // 1. Show the wrong and correct way of accessing a property when the key is stored in a variable.
 // =>
+// let student = {
+//     name: "Aditya",
+//     age: 20
+// };
 
+// let key = "name";
+
+// // Wrong way
+// console.log(student.key); // undefined
+
+// // Correct way
+// console.log(student[key]); // Aditya
 
 // 2. Create an object that has a property with a space in its key and access it correctly.
 // =>
-
+// let student = {
+//     "full name": "Aditya Katariya"
+// };
+// console.log(student["full name"]);
 
 // 3. Explain why we should not depend on the order of properties in an object. Give a short example.
 // =>
-
+// let student = {
+//     age: 20,
+//     name: "Aditya"
+// };
+// console.log(student.name); // Correct
+// console.log(student.age);  // Correct
 
 // 4. Write code that incorrectly uses `this` and then correct it.
 // =>
+// let student = {
+//     name: "Aditya",
 
+//     // Wrong
+//     getName: function() {
+//         return name;
+//     }
+// };
+
+// console.log(student.getName()); // Error
+
+// let student = {
+//     name: "Aditya",
+
+//     getName: function() {
+//         return this.name;
+//     }
+// };
+
+// console.log(student.getName()); // Aditya
 
 // 5. Identify and fix three common mistakes in a given incorrect object-related code snippet (you can create the incorrect code yourself).
 // =>
+// let student = {
+//     name: "Aditya",
+//     age: 20,
+//     marks: [80, 90, 70]
 
+//     getTotal: function() {
+//         return marks[0] + marks[1] + marks[2];
+//     }
+// };
 
+// console.log(student.getTotal());
+
+// let student = {
+//     name: "Aditya",
+//     age: 20,
+//     marks: [80, 90, 70],
+
+//     getTotal: function() {
+//         return this.marks[0] + this.marks[1] + this.marks[2];
+//     }
+// };
+
+// console.log(student.getTotal());
